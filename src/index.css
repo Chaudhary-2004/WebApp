@@ -1,0 +1,134 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-main: #f4f6f8;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8fafb;
+  --text-main: #101418;
+  --text-secondary: #43505c;
+  --text-muted: #5c6b77;
+  --border-subtle: #d8e0e8;
+  --border-strong: #b9c5d1;
+  --accent-primary: #528200;
+  --accent-fill: #76b900;
+  --accent-fill-hover: #68a400;
+  --accent-ink: #0b0f13;
+  --accent-cyan: #0284c7;
+  --code-bg: #12171c;
+}
+
+.dark {
+  --bg-main: #101418;
+  --bg-secondary: #171d23;
+  --bg-card: #202830;
+  --bg-card-hover: #252f38;
+  --text-main: #f5f7fa;
+  --text-secondary: #aab4be;
+  --text-muted: #82909e;
+  --border-subtle: #303a44;
+  --border-strong: #42505e;
+  --accent-primary: #76b900;
+  --accent-fill: #76b900;
+  --accent-fill-hover: #86cf00;
+  --accent-ink: #0b0f13;
+  --accent-cyan: #36c5f0;
+  --code-bg: #0c1014;
+}
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    scroll-behavior: smooth;
+  }
+
+  .dark body {
+    letter-spacing: 0.006em;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-strong);
+}
+
+/* Subtle transition easing */
+.ease-out-snappy {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print-friendly resume styling */
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  body, html, .dark {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+
+  .print-only-sheet a {
+    color: #111827 !important;
+    text-decoration: underline !important;
+  }
+}
