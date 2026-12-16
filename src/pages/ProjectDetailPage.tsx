@@ -487,7 +487,7 @@ export function ProjectDetailPage({
               Screenshots &amp; Visual Artifacts
             </h2>
             <p className="text-xs text-[var(--text-muted)] mt-0.5">
-              Placeholder gallery — attach real terminal captures, model plots, or Streamlit screenshots locally to preview with lightbox zoom.
+              Browse project captures, model plots, dashboards, and terminal views with lightbox zoom.
             </p>
           </div>
           <div>
@@ -511,20 +511,23 @@ export function ProjectDetailPage({
 
         {screenshots.length === 0 ? (
           <div className="rounded-xl border border-dashed border-[var(--border-strong)] bg-[var(--bg-secondary)]/50 p-8 text-center text-xs text-[var(--text-muted)]">
-            No project screenshots uploaded yet for {project.shortTitle}. Interactive architecture diagrams above are active and expandable.
+            No project screenshots are available for {project.shortTitle}. Interactive architecture diagrams above are active and expandable.
           </div>
         ) : (
           <div className="grid gap-4 sm:grid-cols-2">
             {screenshots.map((src, idx) => (
               <div
                 key={idx}
-                className="group relative rounded-xl border border-[var(--border-subtle)] overflow-hidden bg-[var(--bg-card)]"
+                className="group relative rounded-xl border border-[var(--border-subtle)] overflow-hidden bg-[var(--bg-card)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[var(--accent-cyan)]/50 hover:shadow-[0_16px_38px_-18px_rgba(54,197,240,0.55)]"
               >
                 <img
                   src={src}
                   alt={`${project.shortTitle} screenshot ${idx + 1}`}
-                  className="w-full h-56 object-cover"
+                  className="w-full h-56 object-contain transition-transform duration-500 group-hover:scale-[1.025]"
                 />
+                <div className="border-t border-[var(--border-subtle)] px-3 py-2 text-[11px] font-mono text-[var(--text-muted)]">
+                  {project.shortTitle} · Visual {String(idx + 1).padStart(2, '0')}
+                </div>
                 <div className="absolute top-2 right-2 flex items-center gap-1.5">
                   <button
                     type="button"

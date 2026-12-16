@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" fill="none">
+  <rect width="1440" height="810" rx="18" fill="#101418"/>
+  <rect x="1" y="1" width="1438" height="808" rx="17" stroke="#303A44" stroke-width="2"/>
+  <rect x="1" y="1" width="255" height="808" rx="17" fill="#171D23"/>
+  <path d="M256 1V809" stroke="#303A44" stroke-width="2"/>
+  <rect x="26" y="28" width="42" height="42" rx="12" fill="#76B900" fill-opacity=".14"/>
+  <path d="M40 57V42m14 15V37" stroke="#A8E34A" stroke-width="4" stroke-linecap="round"/>
+  <text x="82" y="47" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="21" font-weight="700">DESKTOP ASSISTANT</text>
+  <text x="82" y="68" fill="#82909E" font-family="Arial,sans-serif" font-size="13">VOICE AUTOMATION</text>
+  <rect x="24" y="111" width="208" height="44" rx="9" fill="#76B900" fill-opacity=".15"/>
+  <rect x="24" y="111" width="3" height="44" rx="1.5" fill="#76B900"/>
+  <text x="44" y="139" fill="#A8E34A" font-family="Arial,sans-serif" font-size="15" font-weight="600">Overview</text>
+  <text x="44" y="191" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="15">Command workflow</text>
+  <text x="44" y="235" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="15">Supported actions</text>
+  <text x="44" y="279" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="15">About the assistant</text>
+  <rect x="24" y="716" width="207" height="65" rx="10" fill="#202830" stroke="#303A44"/>
+  <circle cx="43" cy="738" r="5" fill="#76B900"/>
+  <text x="57" y="743" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="13" font-weight="600">Local desktop workflow</text>
+  <text x="39" y="765" fill="#82909E" font-family="Arial,sans-serif" font-size="12">SpeechRecognition · pyttsx3</text>
+  <text x="294" y="61" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="30" font-weight="700">Your voice, translated into desktop actions</text>
+  <text x="294" y="91" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="15">A simple view of the assistant's speech-to-command workflow.</text>
+  <rect x="1168" y="40" width="222" height="34" rx="17" fill="#202830" stroke="#42505E"/>
+  <circle cx="1187" cy="57" r="4" fill="#76B900"/>
+  <text x="1200" y="62" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="12">STREAMLIT-STYLE UI CONCEPT</text>
+  <rect x="294" y="124" width="1096" height="120" rx="14" fill="#171D23" stroke="#303A44"/>
+  <text x="318" y="157" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="17" font-weight="700">Assistant workflow</text>
+  <text x="318" y="181" fill="#82909E" font-family="Arial,sans-serif" font-size="13">Illustrative interface concept · not an application screenshot</text>
+  <rect x="318" y="197" width="236" height="31" rx="8" fill="#202830"/>
+  <text x="336" y="218" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="13">1  Microphone input</text>
+  <path d="M565 212h28m-7-7 7 7-7 7" stroke="#76B900" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="605" y="197" width="236" height="31" rx="8" fill="#202830"/>
+  <text x="623" y="218" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="13">2  Speech recognition</text>
+  <path d="M852 212h28m-7-7 7 7-7 7" stroke="#76B900" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="892" y="197" width="220" height="31" rx="8" fill="#202830"/>
+  <text x="910" y="218" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="13">3  Command routing</text>
+  <path d="M1123 212h28m-7-7 7 7-7 7" stroke="#76B900" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1163" y="197" width="203" height="31" rx="8" fill="#202830"/>
+  <text x="1181" y="218" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="13">4  Desktop action</text>
+  <rect x="294" y="266" width="530" height="282" rx="14" fill="#171D23" stroke="#303A44"/>
+  <text x="318" y="301" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="18" font-weight="700">Try a supported command</text>
+  <text x="318" y="326" fill="#82909E" font-family="Arial,sans-serif" font-size="13">Example phrases can be mapped to local assistant actions.</text>
+  <rect x="318" y="350" width="482" height="58" rx="10" fill="#101418" stroke="#303A44"/>
+  <circle cx="346" cy="379" r="14" fill="#76B900" fill-opacity=".16"/>
+  <path d="M346 370v13m-5-7a5 5 0 0 0 10 0m-5 9v4m-5 0h10" stroke="#A8E34A" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="373" y="375" fill="#82909E" font-family="Arial,sans-serif" font-size="11">VOICE COMMAND EXAMPLE</text>
+  <text x="373" y="394" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="14">“Open a configured application”</text>
+  <text x="318" y="443" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="13">Command categories</text>
+  <rect x="318" y="460" width="145" height="32" rx="16" fill="#202830"/>
+  <text x="337" y="481" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="12">App launching</text>
+  <rect x="472" y="460" width="154" height="32" rx="16" fill="#202830"/>
+  <text x="491" y="481" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="12">Desktop utilities</text>
+  <rect x="635" y="460" width="165" height="32" rx="16" fill="#202830"/>
+  <text x="654" y="481" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="12">Spoken feedback</text>
+  <text x="318" y="523" fill="#82909E" font-family="Arial,sans-serif" font-size="12">Offline voice response is provided with pyttsx3.</text>
+  <rect x="846" y="266" width="544" height="282" rx="14" fill="#171D23" stroke="#303A44"/>
+  <text x="870" y="301" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="18" font-weight="700">Processing pipeline</text>
+  <text x="870" y="326" fill="#82909E" font-family="Arial,sans-serif" font-size="13">From spoken request to a routed local action.</text>
+  <rect x="870" y="350" width="496" height="43" rx="9" fill="#202830"/>
+  <circle cx="893" cy="371" r="12" fill="#0284C7" fill-opacity=".2"/>
+  <text x="916" y="376" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="14">Capture and transcribe speech</text>
+  <text x="1335" y="376" text-anchor="end" fill="#36C5F0" font-family="Arial,sans-serif" font-size="12">SpeechRecognition</text>
+  <rect x="870" y="405" width="496" height="43" rx="9" fill="#202830"/>
+  <circle cx="893" cy="426" r="12" fill="#76B900" fill-opacity=".2"/>
+  <text x="916" y="431" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="14">Normalize and route the command</text>
+  <text x="1335" y="431" text-anchor="end" fill="#A8E34A" font-family="Arial,sans-serif" font-size="12">Python handlers</text>
+  <rect x="870" y="460" width="496" height="43" rx="9" fill="#202830"/>
+  <circle cx="893" cy="481" r="12" fill="#8B5CF6" fill-opacity=".2"/>
+  <text x="916" y="486" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="14">Return spoken confirmation</text>
+  <text x="1335" y="486" text-anchor="end" fill="#B99AFF" font-family="Arial,sans-serif" font-size="12">pyttsx3</text>
+  <rect x="294" y="570" width="1096" height="190" rx="14" fill="#171D23" stroke="#303A44"/>
+  <text x="318" y="606" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="18" font-weight="700">Built for a straightforward local workflow</text>
+  <text x="318" y="633" fill="#82909E" font-family="Arial,sans-serif" font-size="13">A lightweight dashboard layout that can be assembled from standard Streamlit components.</text>
+  <rect x="318" y="657" width="332" height="74" rx="10" fill="#202830"/>
+  <text x="338" y="685" fill="#A8E34A" font-family="Arial,sans-serif" font-size="13" font-weight="700">INPUT</text>
+  <text x="338" y="710" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="14">Microphone capture and transcription</text>
+  <rect x="671" y="657" width="332" height="74" rx="10" fill="#202830"/>
+  <text x="691" y="685" fill="#36C5F0" font-family="Arial,sans-serif" font-size="13" font-weight="700">ROUTING</text>
+  <text x="691" y="710" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="14">Modular command handlers</text>
+  <rect x="1024" y="657" width="342" height="74" rx="10" fill="#202830"/>
+  <text x="1044" y="685" fill="#B99AFF" font-family="Arial,sans-serif" font-size="13" font-weight="700">OUTPUT</text>
+  <text x="1044" y="710" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="14">Desktop action and voice feedback</text>
+</svg>

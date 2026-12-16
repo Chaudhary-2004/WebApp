@@ -236,6 +236,7 @@ export const PROJECTS: Project[] = [
       'Custom Linux graphical terminal emulator and interactive shell written in C using X11 and POSIX system calls—featuring multi-tab rendering, pipelines, I/O redirection, background job control, signal handling, reverse history search, and MultiWatch.',
     overview:
       'Terminator combines a graphical multi-tab X11 terminal interface with a custom POSIX command shell built directly on Linux kernel primitives. Rather than wrapping an existing shell binary, every command goes through a custom tokenizer, parser, pipeline builder, and process execution engine managed with fork(), execvp(), waitpid(), pipe(), dup(), and POSIX signal handlers.',
+    screenshots: ['/assets/projects/terminator-terminal.png'],
     motivation:
       'Standard terminal emulators hide how graphical input events become kernel processes, file descriptor chains, and asynchronous job tables. Building both the X11 frontend and shell runtime from scratch cemented practical mastery of operating-system internals, race-free signal handling, IPC, and low-level memory discipline.',
     githubUrl: 'https://github.com/Chaudhary-2004/shashyTerminal',
@@ -468,6 +469,7 @@ export const PROJECTS: Project[] = [
       'Hybrid machine learning pipeline combining a Temporal Deep Attention Network (TDAN) with Random Forest (baseline) and XGBoost (stronger/final model) to estimate battery State of Health (SOH) and Remaining Useful Life (RUL). Associated with Patent Application No. 202641073777.',
     overview:
       'The project develops a hybrid machine learning pipeline to estimate battery State of Health (SOH) and predict Remaining Useful Life (RUL) using temporal information from historical battery degradation data—serving electric vehicles, energy storage systems, and battery management systems.',
+    screenshots: ['/assets/projects/battery-soh-dashboard.png'],
     motivation:
       'Traditional monitoring methods often rely on predefined thresholds or isolated measurements. Because lithium-ion battery degradation is a time-dependent process accumulated across repeated charging and discharging cycles, a single snapshot cannot adequately capture underlying degradation trends. Combining TDAN temporal feature extraction with downstream tree-based predictors bridges sequence representation learning and structured regression.',
     githubUrl: 'https://github.com/Chaudhary-2004/battery-soh-repo',
@@ -776,6 +778,7 @@ class TemporalAttentionPool(nn.Module):
       'Simulation-based hospital scheduling system formulated as a Markov Decision Process (MDP) implementing Q-Learning, Linear Q-Learning, DQN, and Double DQN (DDQN) with priority fairness-gap analysis and an interactive deployed Streamlit dashboard.',
     overview:
       'This project develops a simulation-based hospital scheduling system that applies reinforcement learning algorithms to optimize patient scheduling, doctor assignment, appointment slots, and ICU resource allocation while explicitly examining fairness across patient priority groups.',
+    screenshots: ['/assets/projects/hospital-rl-streamlit-dashboard.png'],
     motivation:
       'Hospitals continuously allocate limited doctors, appointment slots, and ICU capacity amid stochastic patient arrivals and varying clinical priority. Traditional fixed rules struggle when conditions shift dynamically. Formulating scheduling as a sequential decision-making MDP allows agents to learn adaptive policies while surfacing the trade-off between utilization and priority fairness.',
     githubUrl: 'https://github.com/Chaudhary-2004/RL-Hospital-Scheduling-Reinforcement-Learning',
@@ -1105,6 +1108,7 @@ def compute_ddqn_target(rewards, next_states, dones, gamma, online_net, target_n
       'End-to-end healthcare analytics pipeline covering data cleaning, preprocessing, and comparative evaluation across multiple machine learning classifiers—achieving over 85% prediction accuracy.',
     overview:
       'Built a structured machine learning pipeline for clinical tabular datasets to turn raw health records into reproducible disease prediction models. The workflow covers exploratory analysis, missing-value handling, feature encoding and scaling, model benchmarking, and metric validation across multiple Scikit-learn classifiers.',
+    screenshots: ['/assets/projects/healthcare-analytics-dashboard.svg'],
     motivation:
       'Healthcare classification pipelines require disciplined preprocessing and side-by-side baseline comparisons so accuracy gains come from reliable generalization rather than noisy unscaled inputs or ad-hoc tuning.',
     githubUrl: undefined,
@@ -1253,6 +1257,7 @@ def evaluate_model(clf, X_train, y_train, X_test, y_test):
       'Voice-controlled desktop assistant built with Python, SpeechRecognition, and offline pyttsx3 text-to-speech synthesis for hands-free application launching and routine desktop automation.',
     overview:
       'Designed an interactive desktop assistant that captures microphone commands, transcribes spoken intents into normalized text instructions, executes local operating-system actions and application launches, and confirms outcomes with spoken audio feedback via pyttsx3.',
+    screenshots: ['/assets/projects/desktop-assistant-dashboard.svg'],
     motivation:
       'Exploring audio I/O pipelines, intent routing, and desktop OS scripting provided a practical hands-on bridge between speech interfaces and everyday local automation.',
     githubUrl: 'https://github.com/Chaudhary-2004/Desktop-Assistant',
@@ -1394,6 +1399,7 @@ def listen_command(recognizer: sr.Recognizer, mic: sr.Microphone) -> str | None:
     technologies: ['C++', 'Python', 'Linux', 'Distributed Systems', 'IPC', 'Multithreading', 'Computer Networks'],
     summary:
       'Active in-progress systems engineering project focused on designing a distributed compute engine. Listed strictly as a roadmap preview—no capabilities below are claimed as completed yet.',
+    screenshots: ['/assets/projects/nexus-dashboard.png'],
     overview:
       'NEXUS is currently under active design and early development as a future centerpiece project for distributed systems and backend software engineering. To maintain complete engineering accuracy, none of the planned subsystems listed on this page are claimed as finished or production-verified yet. Case-study benchmarks, verified implementation details, and demos will be published only as components are completed and tested.',
     motivation:

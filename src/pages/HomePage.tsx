@@ -14,9 +14,7 @@ import {
 } from 'lucide-react';
 import { NetworkBackdrop } from '../components/NetworkBackdrop';
 import {
-  BatteryMiniPreview,
   EngineeringRelationshipMap,
-  HospitalRLMiniPreview,
   TerminatorMiniPreview,
 } from '../components/ProjectDiagrams';
 import {
@@ -359,7 +357,7 @@ export function HomePage({
                     className="w-full h-auto object-cover"
                   />
                   <figcaption className="px-3 py-2 text-[11px] font-mono text-[var(--text-muted)] bg-[var(--bg-secondary)] border-t border-[var(--border-subtle)]">
-                    Uploaded ShashyTerminal X11 screenshot
+                    ShashyTerminal desktop capture
                   </figcaption>
                 </figure>
               ) : (
@@ -373,7 +371,16 @@ export function HomePage({
         <article className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-card)] p-5 sm:p-7 transition-colors duration-150 hover:border-[var(--border-strong)]">
           <div className="grid gap-7 lg:grid-cols-[1fr_1.15fr] items-center">
             <div className="order-2 lg:order-1">
-              <BatteryMiniPreview />
+              <figure className="group relative overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[#07111f] shadow-lg transition-all duration-300 hover:-translate-y-1 hover:border-[var(--accent-cyan)]/60 hover:shadow-[0_16px_44px_-18px_rgba(54,197,240,0.5)]">
+                <img
+                  src={battery.screenshots?.[0]}
+                  alt="Battery SOH and RUL analytics dashboard"
+                  className="w-full aspect-[16/9] object-cover transition-transform duration-500 group-hover:scale-[1.035]"
+                />
+                <figcaption className="border-t border-white/10 px-3 py-2 text-[11px] font-mono text-slate-300">
+                  Battery SOH &amp; RUL · Model performance dashboard
+                </figcaption>
+              </figure>
             </div>
 
             <div className="order-1 lg:order-2 space-y-4">
@@ -497,7 +504,16 @@ export function HomePage({
             </div>
 
             <div>
-              <HospitalRLMiniPreview />
+              <figure className="group relative overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[#07111f] shadow-lg transition-all duration-300 hover:-translate-y-1 hover:border-[var(--accent-cyan)]/60 hover:shadow-[0_16px_44px_-18px_rgba(54,197,240,0.5)]">
+                <img
+                  src={hospital.screenshots?.[0]}
+                  alt="Reinforcement learning training and evaluation dashboard"
+                  className="w-full aspect-[16/9] object-cover transition-transform duration-500 group-hover:scale-[1.035]"
+                />
+                <figcaption className="border-t border-white/10 px-3 py-2 text-[11px] font-mono text-slate-300">
+                  Hospital Scheduling RL · Agent training dashboard
+                </figcaption>
+              </figure>
             </div>
           </div>
         </article>

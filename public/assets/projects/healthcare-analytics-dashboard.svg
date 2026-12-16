@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" fill="none">
+  <rect width="1440" height="810" rx="18" fill="#101418"/>
+  <rect x="1" y="1" width="1438" height="808" rx="17" stroke="#303A44" stroke-width="2"/>
+  <rect x="1" y="1" width="255" height="808" rx="17" fill="#171D23"/>
+  <path d="M256 1V809" stroke="#303A44" stroke-width="2"/>
+  <rect x="25" y="27" width="43" height="43" rx="12" fill="#36C5F0" fill-opacity=".14"/>
+  <path d="M46 37v22m-10-11h20" stroke="#36C5F0" stroke-width="3" stroke-linecap="round"/>
+  <text x="81" y="47" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="19" font-weight="700">HEALTH ANALYTICS</text>
+  <text x="81" y="68" fill="#82909E" font-family="Arial,sans-serif" font-size="12">MODEL WORKSPACE</text>
+  <rect x="24" y="111" width="208" height="44" rx="9" fill="#36C5F0" fill-opacity=".12"/>
+  <rect x="24" y="111" width="3" height="44" rx="1.5" fill="#36C5F0"/>
+  <text x="44" y="139" fill="#69D7F5" font-family="Arial,sans-serif" font-size="15" font-weight="600">Overview</text>
+  <text x="44" y="191" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="15">Dataset</text>
+  <text x="44" y="235" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="15">Preprocessing</text>
+  <text x="44" y="279" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="15">Model comparison</text>
+  <text x="44" y="323" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="15">Prediction</text>
+  <rect x="24" y="716" width="207" height="65" rx="10" fill="#202830" stroke="#303A44"/>
+  <circle cx="43" cy="738" r="5" fill="#36C5F0"/>
+  <text x="57" y="743" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="13" font-weight="600">Clinical tabular data</text>
+  <text x="39" y="765" fill="#82909E" font-family="Arial,sans-serif" font-size="12">Local analysis workspace</text>
+  <text x="294" y="61" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="30" font-weight="700">Healthcare prediction workspace</text>
+  <text x="294" y="91" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="15">Explore preprocessing and compare supervised classification models.</text>
+  <rect x="1168" y="40" width="222" height="34" rx="17" fill="#202830" stroke="#42505E"/>
+  <circle cx="1187" cy="57" r="4" fill="#36C5F0"/>
+  <text x="1200" y="62" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="12">STREAMLIT-STYLE UI CONCEPT</text>
+  <rect x="294" y="124" width="1096" height="112" rx="14" fill="#171D23" stroke="#303A44"/>
+  <text x="318" y="157" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="17" font-weight="700">Analysis workflow</text>
+  <text x="318" y="181" fill="#82909E" font-family="Arial,sans-serif" font-size="13">Illustrative interface concept · not an application screenshot</text>
+  <rect x="318" y="195" width="235" height="27" rx="7" fill="#202830"/>
+  <text x="335" y="214" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="12">1  Inspect dataset</text>
+  <path d="M562 208h26m-7-7 7 7-7 7" stroke="#36C5F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="600" y="195" width="235" height="27" rx="7" fill="#202830"/>
+  <text x="617" y="214" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="12">2  Prepare features</text>
+  <path d="M844 208h26m-7-7 7 7-7 7" stroke="#36C5F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="882" y="195" width="235" height="27" rx="7" fill="#202830"/>
+  <text x="899" y="214" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="12">3  Compare models</text>
+  <path d="M1126 208h26m-7-7 7 7-7 7" stroke="#36C5F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1164" y="195" width="202" height="27" rx="7" fill="#202830"/>
+  <text x="1181" y="214" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="12">4  Review metrics</text>
+  <rect x="294" y="258" width="515" height="230" rx="14" fill="#171D23" stroke="#303A44"/>
+  <text x="318" y="293" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="18" font-weight="700">Dataset preparation</text>
+  <text x="318" y="319" fill="#82909E" font-family="Arial,sans-serif" font-size="13">Typical checks before model training.</text>
+  <rect x="318" y="342" width="467" height="39" rx="8" fill="#202830"/>
+  <circle cx="339" cy="361" r="6" fill="#36C5F0"/>
+  <text x="356" y="366" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="13">Inspect columns and value types</text>
+  <rect x="318" y="391" width="467" height="39" rx="8" fill="#202830"/>
+  <circle cx="339" cy="410" r="6" fill="#36C5F0"/>
+  <text x="356" y="415" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="13">Handle missing values and class balance</text>
+  <rect x="318" y="440" width="467" height="31" rx="8" fill="#202830"/>
+  <circle cx="339" cy="455" r="6" fill="#36C5F0"/>
+  <text x="356" y="460" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="13">Encode and scale model features</text>
+  <rect x="831" y="258" width="559" height="230" rx="14" fill="#171D23" stroke="#303A44"/>
+  <text x="855" y="293" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="18" font-weight="700">Model comparison</text>
+  <text x="855" y="319" fill="#82909E" font-family="Arial,sans-serif" font-size="13">Add evaluation outputs from the selected dataset run.</text>
+  <rect x="855" y="342" width="511" height="34" rx="7" fill="#202830"/>
+  <text x="870" y="364" fill="#82909E" font-family="Arial,sans-serif" font-size="11" font-weight="700">CLASSIFIER</text>
+  <text x="1083" y="364" fill="#82909E" font-family="Arial,sans-serif" font-size="11" font-weight="700">ACCURACY</text>
+  <text x="1191" y="364" fill="#82909E" font-family="Arial,sans-serif" font-size="11" font-weight="700">PRECISION</text>
+  <text x="1301" y="364" fill="#82909E" font-family="Arial,sans-serif" font-size="11" font-weight="700">RECALL</text>
+  <path d="M855 390h511M855 426h511M855 462h511" stroke="#303A44"/>
+  <text x="870" y="414" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="13">Logistic Regression</text>
+  <text x="1083" y="414" fill="#82909E" font-family="Arial,sans-serif" font-size="13">—</text>
+  <text x="1191" y="414" fill="#82909E" font-family="Arial,sans-serif" font-size="13">—</text>
+  <text x="1301" y="414" fill="#82909E" font-family="Arial,sans-serif" font-size="13">—</text>
+  <text x="870" y="450" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="13">Decision Tree</text>
+  <text x="1083" y="450" fill="#82909E" font-family="Arial,sans-serif" font-size="13">—</text>
+  <text x="1191" y="450" fill="#82909E" font-family="Arial,sans-serif" font-size="13">—</text>
+  <text x="1301" y="450" fill="#82909E" font-family="Arial,sans-serif" font-size="13">—</text>
+  <rect x="294" y="510" width="1096" height="250" rx="14" fill="#171D23" stroke="#303A44"/>
+  <text x="318" y="547" fill="#F5F7FA" font-family="Arial,sans-serif" font-size="18" font-weight="700">Evaluation summary</text>
+  <text x="318" y="574" fill="#82909E" font-family="Arial,sans-serif" font-size="13">Metrics populate from the trained model; no sample scores are shown in this concept.</text>
+  <rect x="318" y="599" width="250" height="126" rx="11" fill="#202830"/>
+  <text x="339" y="630" fill="#69D7F5" font-family="Arial,sans-serif" font-size="13" font-weight="700">CLASSIFICATION METRICS</text>
+  <text x="339" y="661" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="14">Accuracy · Precision</text>
+  <text x="339" y="686" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="14">Recall · F1 score</text>
+  <text x="339" y="711" fill="#82909E" font-family="Arial,sans-serif" font-size="12">Results from selected evaluation</text>
+  <rect x="585" y="599" width="250" height="126" rx="11" fill="#202830"/>
+  <text x="606" y="630" fill="#A8E34A" font-family="Arial,sans-serif" font-size="13" font-weight="700">PREPROCESSING</text>
+  <text x="606" y="661" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="14">Missing-value handling</text>
+  <text x="606" y="686" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="14">Encoding · feature scaling</text>
+  <text x="606" y="711" fill="#82909E" font-family="Arial,sans-serif" font-size="12">Applied consistently per split</text>
+  <rect x="852" y="599" width="514" height="126" rx="11" fill="#202830"/>
+  <text x="875" y="630" fill="#B99AFF" font-family="Arial,sans-serif" font-size="13" font-weight="700">MODEL REVIEW</text>
+  <text x="875" y="662" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="14">Compare classifiers on the same prepared data.</text>
+  <text x="875" y="687" fill="#AAB4BE" font-family="Arial,sans-serif" font-size="14">Inspect metrics before selecting a model.</text>
+  <text x="875" y="711" fill="#82909E" font-family="Arial,sans-serif" font-size="12">Streamlit-ready layout · illustrative interface concept</text>
+</svg>

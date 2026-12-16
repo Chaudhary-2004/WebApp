@@ -335,6 +335,21 @@ export function ProjectsPage({ onNavigate, onNotify }: ProjectsPageProps) {
                     </button>
                   </h2>
 
+                  {proj.screenshots?.[0] && (
+                    <button
+                      type="button"
+                      onClick={() => onNavigate(`#/projects/${proj.slug}`)}
+                      className="group block w-full rounded-lg border border-[var(--border-subtle)] overflow-hidden bg-black text-left transition-all duration-300 hover:-translate-y-0.5 hover:border-[var(--accent-cyan)]/50 hover:shadow-[0_12px_30px_-16px_rgba(54,197,240,0.55)]"
+                      aria-label={`Open ${proj.shortTitle} case study`}
+                    >
+                      <img
+                        src={proj.screenshots[0]}
+                        alt={`${proj.shortTitle} project screenshot`}
+                        className="w-full h-44 object-contain transition-transform duration-500 group-hover:scale-[1.025]"
+                      />
+                    </button>
+                  )}
+
                   <p className="text-sm text-[var(--text-secondary)] leading-relaxed">
                     {proj.summary}
                   </p>

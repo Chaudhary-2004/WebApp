@@ -58,6 +58,7 @@ export interface Project {
   technologies: string[];
   summary: string;
   overview: string;
+  screenshots?: string[];
   motivation: string;
   githubUrl?: string;
   githubCloneUrl?: string;

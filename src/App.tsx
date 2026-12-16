@@ -9,7 +9,7 @@ import { CommandSearch } from './components/CommandSearch';
 import { InteractiveTerminal } from './components/InteractiveTerminal';
 import { Sidebar } from './components/Sidebar';
 import { TopBar, type BreadcrumbItem } from './components/TopBar';
-import { PROFILE, PROJECT_BY_SLUG } from './data/portfolioData';
+import { PROFILE, PROJECT_BY_SLUG, PROJECTS } from './data/portfolioData';
 import { ContactPage } from './pages/ContactPage';
 import { HomePage } from './pages/HomePage';
 import { NotFoundPage } from './pages/NotFoundPage';
@@ -84,12 +84,20 @@ export default function App() {
   const [resumePdfUrl, setResumePdfUrl] = useState<string | null>(null);
   const [resumePdfName, setResumePdfName] = useState<string | null>(null);
   const [projectScreenshots, setProjectScreenshots] = useState<Record<string, string[]>>(() => {
+    let saved: Record<string, string[]> = {};
     try {
-      const saved = localStorage.getItem('sc_portfolio_screenshots');
-      return saved ? (JSON.parse(saved) as Record<string, string[]>) : {};
+      const raw = localStorage.getItem('sc_portfolio_screenshots');
+      saved = raw ? (JSON.parse(raw) as Record<string, string[]>) : {};
     } catch {
-      return {};
+      saved = {};
     }
+
+    return PROJECTS.reduce<Record<string, string[]>>((result, project) => {
+      const defaults = project.screenshots ?? [];
+      const local = saved[project.id] ?? [];
+      result[project.id] = Array.from(new Set([...defaults, ...local]));
+      return result;
+    }, {});
   });
 
   const notify = useCallback((message: string) => {
